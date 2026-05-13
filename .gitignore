@@ -1,0 +1,5 @@
+push2remarkable
+build/
+push2remarkable.spec
+__pycache__/
+*.pyc
